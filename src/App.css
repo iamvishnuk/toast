@@ -1,0 +1,14 @@
+* {
+  margin: 0;
+  padding: 0;
+  background: white;
+  color: black;
+}
+
+.triggerBtn {
+  padding: 10px 20px;
+  border-radius: 5px;
+  background: black;
+  color: white;
+  font-size: 20px;
+}
